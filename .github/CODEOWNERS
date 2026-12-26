@@ -1,0 +1,10 @@
+# Proposed reviewer handles. Replace with real teams before hosting.
+* @careers/experience
+/app/features/candidate/ @careers/experience
+/app/features/public/ @careers/experience
+/app/features/recruiter/ @careers/recruitment
+/app/features/manager/ @careers/recruitment
+/app/features/hr/ @careers/people
+/app/features/admin/ @careers/platform
+/app/features/support/ @careers/candidate-operations
+/app/features/interviewer/ @careers/recruitment
